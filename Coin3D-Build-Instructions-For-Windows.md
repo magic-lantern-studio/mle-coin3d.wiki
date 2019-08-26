@@ -1,7 +1,16 @@
-# Coin 3D Build Instructions for Windows
 This page describes how to build Coin 3D for the Windows 7 operating system.
 
-[TOC]
+## Table of Contents
+
+- [Build Dependencies](#build-dependencies)
+- [Download the Source](#download-the-source)
+  * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
+- [Patch files](#patch-files)
+  * [Patch SbBasic.h](#patch-sbbasic.h)
+  * [Patch freetype.cpp](#patch-freetype.cpp)
+- [Configure the Build Directory](#configure-the-build-directory)
+- [Build the Coin Library](#build-the-coin-library)
+- [Install the Coin Library](#install-the-coin-library)
 
 -----
 
