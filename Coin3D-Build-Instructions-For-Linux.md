@@ -1,7 +1,12 @@
-# Coin 3D Build Instructions for Linux
 This page describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system.
 
-[TOC]
+# Table of Contents
+
+- [Build Dependencies](#build-dependencies)
+- [Download the Source](#download-the-source)
+  * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
+- [Patch files](#patch-files)
+  (Patch SbBasic.h)(#patch-sbbasic.h)
 
 -----
 
