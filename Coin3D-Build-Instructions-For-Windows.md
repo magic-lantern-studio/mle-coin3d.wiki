@@ -24,13 +24,13 @@ Install the required tools and development libraries:
 Set the COINDIR variable to the installation directory for Coin3. For these instructions, use C:\Coin3.
 
 ## Download the Source
-The Wizzer Works Coin 3D source code resides on Sourceforge (https://sourceforge.net/projects/coin3d/). It is in a Git repository and the following instructions can be used to retrieve the source.
+The Wizzer Works Coin 3D source code resides on Github (https://github.com/coin3d/Coin3D). It is in a Git repository and the following instructions can be used to retrieve the source.
 
 In the Git Bash Window, run:
 
 ~~~~
 cd <workarea>
-git clone git://git.code.sf.net/p/coin3d/code coin3d-code
+git clone git@github.com:coin3d/Coin3D.git coin3d-code
 ~~~~
 
 A ***coin3d-code*** project will be created in the <workarea> directory.
