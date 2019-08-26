@@ -21,4 +21,4 @@ To build Coin3D, please use the following instructions:
 
 * [Coin3D Build Instructions for Linux](Coin3D_Build_Instructions_For_Linux)
 * [Coin3D Build Instructions for Windows](Coin3D_Build_Instructions_For_Windows)
-* [Coin3D Build Instructions for Mac](Coin3D_Build_Instructions_For_Mac)
+* [Coin3D Build Instructions for Mac](Coin3D Build Instructions For Mac)
