@@ -22,10 +22,10 @@ sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev auto
 ~~~~
 
 ## Download the Source
-The Wizzer Works Coin 3D source code resides on Sourceforge (https://sourceforge.net/projects/coin3d/). It is in a Git repository and the following command can be used to retrieve the source:
+The Wizzer Works Coin 3D source code resides on Github (https://github.com/coin3d/Coin3D). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~
-git clone git://git.code.sf.net/p/coin3d/code coin3d-code
+git clone git@github.com:coin3d/Coin3D.git
 ~~~~
 
 ### Use the Magic Lantern Branch
