@@ -1,4 +1,4 @@
-#Coin 3D Build Instructions for Windows
+# Coin 3D Build Instructions for Windows
 This page describes how to build Coin 3D for the Windows 7 operating system.
 
 [TOC]
