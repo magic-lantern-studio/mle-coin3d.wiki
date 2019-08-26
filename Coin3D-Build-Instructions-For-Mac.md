@@ -1,11 +1,22 @@
-# Coin 3D Build Instructions for Mac
 This page describes how to build Coin 3D for the Macintosh operating system.
 
 ~~~~
 Note: The Xcode project in the build directory is currently broken. These instructions use the autoconf toolchain.
 ~~~~
 
-[TOC]
+## Table of Contents
+
+- [Build Dependencies](#build-dependencies)
+  * [MAC Toolchain](#mac-toolchain)
+  * [Doxygen](#doxygen_
+- [Download the Source](#download-the-source)
+  * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
+- [Patch files](#patch-files)
+  * [Patch SbBasic.h](#patch-sbbasic.h)
+  * [Patch freetype.cpp](#patch-freetype.cpp)
+- [Configure the Build Directory](#configure-the-build-directory)
+- [Build the Coin Library](#build-the-coin-library)
+- [Install the Coin Library](#install-the-coin-library)
 
 -----
 
