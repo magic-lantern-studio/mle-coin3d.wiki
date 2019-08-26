@@ -40,7 +40,7 @@ export PATH=/Applications/Doxygen.app/Contents/Resources:$PATH
 The Wizzer Works Coin 3D source code resides on Sourceforge (https://sourceforge.net/projects/coin3d/). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~
-git clone git://git.code.sf.net/p/coin3d/code coin3d-code
+git clone git@github.com:coin3d/Coin3D.git coin3d-code
 ~~~~
 
 ### Use the Magic Lantern Branch
