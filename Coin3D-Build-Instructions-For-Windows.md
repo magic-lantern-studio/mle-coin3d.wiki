@@ -9,8 +9,9 @@ This page describes how to build Coin 3D for the Windows 7 operating system.
   * [Patch SbBasic.h](#patch-sbbasic.h)
   * [Patch freetype.cpp](#patch-freetype.cpp)
 - [Configure the Build Directory](#configure-the-build-directory)
-- [Build the Coin Library](#build-the-coin-library)
-- [Install the Coin Library](#install-the-coin-library)
+- [Build the Coin Libraries](#build-the-coin-libraries)
+- [Build the Coin Documentation](#build-the-coin-documentation)
+- [Install the Coin Libraries](#install-the-coin-libraries)
 
 -----
 
