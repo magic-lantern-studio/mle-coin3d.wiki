@@ -8,6 +8,9 @@ This page describes how to build Coin 3D for the Ubuntu 14.04 LTS operating syst
 - [Patch files](#patch-files)
   * [Patch SbBasic.h](#patch-sbbasic.h)
   * [Patch freetype.cpp](#patch-freetype.cpp)
+- [Configure the Build Directory](#configure-the-build-directory)
+- [Build the Coin Library](#build-the-coin-library)
+- [Install the Coin Library](#install-the-coint-library)
 
 -----
 
