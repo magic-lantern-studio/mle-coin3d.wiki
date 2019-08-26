@@ -8,7 +8,7 @@ Note: The Xcode project in the build directory is currently broken. These instru
 
 - [Build Dependencies](#build-dependencies)
   * [MAC Toolchain](#mac-toolchain)
-  * [Doxygen](#doxygen_
+  * [Doxygen](#doxygen)
 - [Download the Source](#download-the-source)
   * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
 - [Patch files](#patch-files)
