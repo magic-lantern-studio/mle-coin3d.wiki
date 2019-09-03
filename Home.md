@@ -1,8 +1,8 @@
-# Welcome to Coin3D!
+# Welcome to mle-coin3d!
 
-Coin3D is a high-level, retained-mode toolkit for effective 3D graphics development. It is API compatible with Open Inventor 2.1.
+mle-coin3d is a high-level, retained-mode toolkit for effective 3D graphics development. It is API compatible with Open Inventor 2.1.
 
-Coin3D is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
+mle-coin3d is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
 
 ## Coin3D Licensing
 
