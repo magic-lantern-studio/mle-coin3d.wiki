@@ -26,6 +26,7 @@ The Wizzer Works Coin 3D source code resides on Github (https://github.com/coin3
 
 ~~~~
 git clone git@github.com:coin3d/Coin3D.git coin3d-code
+git clone git@github.com:coin3d/mle-coin3d.git coin3d-code
 ~~~~
 
 ### Use the Magic Lantern Branch
