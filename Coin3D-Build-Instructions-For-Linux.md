@@ -1,4 +1,4 @@
-This page describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system.
+This page describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system. It has also been verified for the Ubuntu 18.04 LTS platform.
 
 ## Table of Contents
 
@@ -38,7 +38,7 @@ git checkout magiclantern
 Note that the master branch contains the source from the original Coin3D v3.1.3 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 ## Patch files
-The version of g++ distrubuted with Ubuntu 14.04 does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
+The version of g++ distrubuted with Ubuntu 14.04 (or higher) does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
 
 Note that these patches do not appear to be necessary if building on an Ubuntu 12.04 based platform.
 
