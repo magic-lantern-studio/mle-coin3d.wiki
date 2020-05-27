@@ -2,6 +2,7 @@ This page describes how to build Coin 3D v4.0.0 for the Ubuntu 18.04 LTS platfor
 
 ## Table of Contents
 * [Build Dependencies](#build-dependencies)
+* [Download the Source](#download-the-source)
 
 # Build Dependencies
 
