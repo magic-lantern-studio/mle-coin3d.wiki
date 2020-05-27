@@ -3,6 +3,7 @@ This page describes how to build Coin 3D v4.0.0 for the Ubuntu 18.04 LTS platfor
 ## Table of Contents
 * [Build Dependencies](#build-dependencies)
 * [Download the Source](#download-the-source)
+* [Run CMake](#run-cmake)
 
 # Build Dependencies
 
@@ -21,3 +22,13 @@ git clone --branch --recurse-submodules Coin-4.0.0 git@github.com:coin3d/coin.gi
 ````
 
 The last tagged release, **Coin-4.0.0**, will be cloned to the _coin_ directory.
+
+# Run CMake
+
+Use _cmake_ to generate a build environment with UNIX Makefiles.
+
+````
+cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
+````
+
+This will create a coin_build directory containing the build Makefile hierarchy.
