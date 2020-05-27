@@ -31,4 +31,4 @@ Use _cmake_ to generate a build environment with UNIX Makefiles.
 cmake -Hcoin -Bcoin_build -G "Unix Makefiles" -DCMAKE_INSTALL_PREFIX=/usr/local -DCMAKE_BUILD_TYPE=Release -DCOIN_BUILD_DOCUMENTATION=OFF
 ````
 
-This will create a coin_build directory containing the build Makefile hierarchy.
+This will create a **coin_build** directory containing the build Makefile hierarchy.
