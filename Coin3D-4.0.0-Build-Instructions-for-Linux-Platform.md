@@ -2,6 +2,7 @@ This page describes how to build Coin 3D v4.0.0 for the Ubuntu 18.04 LTS platfor
 
 ## Table of Contents
 * [Build Dependencies](#build-dependencies)
+  * [Install Boost Libraries](#install-boost-libraries)
 * [Download the Source](#download-the-source)
 * [Run CMake](#run-cmake)
 * [Build Coin](#build-coin)
@@ -13,6 +14,21 @@ Install the required tools and development libraries:
 
 ````
 $ sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev autoconf autogen doxygen cmake
+````
+
+## Install Boost Libraries
+
+Install the dependent Boost libraries:
+
+````
+$ sudo apt install libboost-dev
+$ sudo apt install libboost-all-dev
+````
+
+To validate that Boost has been installed correctly, run:
+
+````
+$ dpkg -s libboost-dev | grep Version
 ````
 
 # Download the Source
