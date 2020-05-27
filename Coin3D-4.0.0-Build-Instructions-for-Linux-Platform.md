@@ -17,7 +17,7 @@ sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev auto
 The Coin 3D 4.0.0 source code resides on Github (https://github.com/coin3d/coin). It is in a Git repository and the following command can be used to retrieve the source:
 
 ````
-git clone --branch Coin-4.0.0 git@github.com:coin3d/coin.git
+git clone --branch --recurse-submodules Coin-4.0.0 git@github.com:coin3d/coin.git
 ````
 
 The last tagged release, **Coin-4.0.0**, will be cloned to the _coin_ directory.
