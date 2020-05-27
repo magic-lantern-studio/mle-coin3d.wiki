@@ -53,7 +53,7 @@ This will create a **coin_build** directory containing the build Makefile hierar
 
 # Build Coin
 
-Use the following commands to build the coin source code:
+Build the Coin library, **libCoin.so**:
 
 ````
 $ cd coin_build
@@ -62,8 +62,10 @@ $ make
 
 # Install Coin
 
-Now install the coin libraries:
+To install the library, header files and documentation, do the following:
 
 ````
 $ make install
 ````
+
+The library will be installed in _/usr/local/lib/libCoin.so_. The header files will be installed in the _/usr/local/include_ directory. HTML pages are populated in the _/usr/local/share/doc/coin/html_ directory. The manual pages are installed into _/usr/local/man_.
