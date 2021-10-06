@@ -22,14 +22,14 @@ sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev auto
 ~~~~
 
 ## Download the Source
-The Wizzer Works Coin 3D source code resides on Github (https://github.com/coin3d/Coin3D). It is in a Git repository and the following command can be used to retrieve the source:
+The Wizzer Works Coin 3D source code resides on Github (git@github.com:magic-lantern-studio/coin.git). It is in a Git repository and the following command can be used to retrieve the source:
 
 ~~~~
-git clone git@github.com:coin3d/mle-coin3d.git coin3d-code
+git clone git@github.com:magic-lantern-studio/coin.git coin3d-code
 ~~~~
 
 ### Use the Magic Lantern Branch
-To build the source modified for the Wizzer Works Magic Lantern project,  switch to the **magiclantern** branch:
+To build the source modified for the Wizzer Works Magic Lantern project, switch to the **magiclantern** branch:
 
 ~~~~
 git checkout magiclantern
@@ -38,7 +38,7 @@ git checkout magiclantern
 Note that the master branch contains the source from the original Coin3D v3.1.3 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
 ## Patch files
-The version of g++ distrubuted with Ubuntu 14.04 (or higher) does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
+The version of g++ distributed with Ubuntu 14.04 (or higher) does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
 
 Note that these patches do not appear to be necessary if building on an Ubuntu 12.04 based platform.
 
