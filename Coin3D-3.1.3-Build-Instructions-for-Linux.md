@@ -45,18 +45,20 @@ git checkout magiclantern
 
 Note that the master branch contains the source from the original Coin3D v3.1.3 tar package. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
 
-## Patch files
+#### Patch files
 The version of g++ distributed with Ubuntu 14.04 (or higher) does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
 
-> **Note:_** These patches have already been applied to the **magiclantern** branch.
+> **_Note:_** These patches have already been applied to the **magiclantern** branch.
 
-> **Note:_** These patches do not appear to be necessary if building on an Ubuntu 12.04 based platform.
+> **_Note:_** These patches do not appear to be necessary if building on an Ubuntu 12.04 based platform.
 
 ### Patch SbBasic.h
 In *"include/Inventor/SbBasic.h"*, add the following **#include** reference:
 
 ~~~~
+#ifndef NDEBUG
 #include <Inventor/C/errors/debugerror.h>
+#endif // !NDEBUG
 ~~~~
 
 ### Patch freetype.cpp
