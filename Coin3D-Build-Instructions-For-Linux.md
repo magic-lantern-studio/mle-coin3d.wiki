@@ -21,6 +21,13 @@ Install the required tools and development libraries:
 sudo apt-get install git g++ mesa-common-dev libglu1-mesa-dev freeglut3-dev autoconf autogen doxygen
 ~~~~
 
+### Install Boost
+Coin 3D has a dependency on the [Boost](https://www.boost.org/) utility libraries. Install this by doing:
+
+````
+sudo apt-get install libboost-all-dev
+````
+
 ## Download the Source
 The Wizzer Works Coin 3D source code resides on Github (git@github.com:magic-lantern-studio/coin.git). It is in a Git repository and the following command can be used to retrieve the source:
 
