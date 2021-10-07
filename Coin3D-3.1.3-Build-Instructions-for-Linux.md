@@ -52,7 +52,7 @@ The version of g++ distributed with Ubuntu 14.04 (or higher) does not cleanly co
 
 > **_Note:_** These patches do not appear to be necessary if building on an Ubuntu 12.04 based platform.
 
-#### Patch SbBasic.h
+##### Patch SbBasic.h
 In *"include/Inventor/SbBasic.h"*, add the following **#include** reference:
 
 ~~~~
@@ -61,7 +61,7 @@ In *"include/Inventor/SbBasic.h"*, add the following **#include** reference:
 #endif // !NDEBUG
 ~~~~
 
-#### Patch freetype.cpp
+##### Patch freetype.cpp
 In *"src/fonts/freetype.cpp"*, add the following** #include** reference at line 49:
 
 ~~~~
