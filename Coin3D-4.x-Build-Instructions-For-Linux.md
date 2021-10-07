@@ -1,4 +1,4 @@
-This page describes how to build Coin 3D for the Ubuntu 14.04 LTS operating system. These instructions have also been verified for the Ubuntu 18.04 LTS platform.
+This page describes how to build Coin 3D version 4.0 for the Ubuntu 18.04 LTS 64-bit platform.
 
 ## Table of Contents
 
