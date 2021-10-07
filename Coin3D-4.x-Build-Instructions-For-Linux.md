@@ -1,5 +1,7 @@
 This page describes how to build Coin 3D version 4.0 for the Ubuntu 18.04 LTS 64-bit platform.
 
+> **_Note:_** These instructions do not use code from this git repository, _mle-coin3d_.
+
 ## Table of Contents
 
 - [Build Dependencies](#build-dependencies)
