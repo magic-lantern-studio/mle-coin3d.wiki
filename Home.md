@@ -20,6 +20,6 @@ This version of Coin3D should work independently of Magic Lantern and may be use
 
 To build Coin3D, please use the following instructions:
 
-* [[Coin3D Build Instructions for Linux]]
+* [[Coin3D 4.x Build Instructions for Linux]]
 * [[Coin3D Build Instructions for Windows]]
 * [[Coin3D Build Instructions for Mac]]
