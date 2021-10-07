@@ -5,9 +5,6 @@ This page describes how to build Coin 3D version 4.0 for the Ubuntu 18.04 LTS 64
 - [Build Dependencies](#build-dependencies)
 - [Download the Source](#download-the-source)
   * [Use the Magic Lantern Branch](#use-the-magic-lantern-branch)
-  * [Patch files](#patch-files)
-    * [Patch SbBasic.h](#patch-sbbasic.h)
-    * [Patch freetype.cpp](#patch-freetype.cpp)
 - [Configure the Build Directory](#configure-the-build-directory)
 - [Build the Coin Library](#build-the-coin-library)
 - [Install the Coin Library](#install-the-coin-library)
@@ -44,27 +41,6 @@ git checkout magiclantern
 ~~~~
 
 Note that the master branch contains the source from the original Coin3D 4.0. The master branch will not be modified unless it is necessary to be maintained (i.e. bug fixes) outside the scope of Magic Lantern.
-
-### Patch files
-The version of g++ distributed with Ubuntu 14.04 (or higher) does not cleanly compile the Coin 3.1.3 source. Use the following patches to rectify this issue.
-
-> **_Note:_** These patches do not appear to be necessary if building on an Ubuntu 12.04 based platform.
-
-#### Patch SbBasic.h
-In *"include/Inventor/SbBasic.h"*, add the following **#include** reference:
-
-~~~~
-#include <Inventor/C/errors/debugerror.h>
-~~~~
-
-#### Patch freetype.cpp
-In *"src/fonts/freetype.cpp"*, add the following** #include** reference at line 49:
-
-~~~~
-#include <cstdlib>
-~~~~
-
-Do this right before the **extern "C"** code.
 
 ## Configure the Build Directory
 Build the libraries and distribution elements (i.e. documentation) in a separate directory. Be sure to enable the HTML and man page generation.
