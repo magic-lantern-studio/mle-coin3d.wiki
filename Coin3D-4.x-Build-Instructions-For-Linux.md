@@ -39,6 +39,7 @@ git clone git@github.com:magic-lantern-studio/coin.git coin3d-code
 To build the source modified for the Wizzer Works Magic Lantern project, switch to the **magiclantern** branch:
 
 ~~~~
+cd coin3d-code
 git checkout magiclantern
 ~~~~
 
