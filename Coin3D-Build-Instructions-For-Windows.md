@@ -1,4 +1,6 @@
-This page describes how to build Coin 3D for the Windows 7 operating system.
+This page describes how to build Coin 3D for the Windows 10 operating system.
+
+> ℹ️ **Note**: Support for Windows 7 and below has been deprecated.
 
 ## Table of Contents
 
