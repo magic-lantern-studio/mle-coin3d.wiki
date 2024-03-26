@@ -1,5 +1,8 @@
 # Welcome to mle-coin3d!
 
+> [!NOTE]
+> Please use the instructions found at [Coin 4.0.0 Build Instructions for Linux](https://github.com/magic-lantern-studio/coin/wiki/Coin-4.0.0-Build-Instructions-for-Linux). These instructions for v3.1.3 have been deprecated since cmake is the supported build environment for v4.0.0.
+
 mle-coin3d is a high-level, retained-mode toolkit for effective 3D graphics development. It is API compatible with Open Inventor 2.1. mle-coin3d is derived from Coin3D v3.1.3 with modifications made to support the WizzerWorks Magic Lantern projects.
 
 mle-coin3d is Free Software, published under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause).
